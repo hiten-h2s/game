@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Snake | Premium Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="game-container">
+        <header class="game-header">
+            <h1 class="game-title">NEON<span>SNAKE</span></h1>
+            <div class="stats-panel">
+                <div class="stat-item">
+                    <span class="stat-label">SCORE</span>
+                    <span id="current-score" class="stat-value">000</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">BEST</span>
+                    <span id="high-score" class="stat-value">000</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="canvas-wrapper">
+            <canvas id="game-canvas"></canvas>
+            
+            <div id="game-overlay" class="overlay hidden">
+                <div class="overlay-content">
+                    <h2 id="overlay-title">GAME OVER</h2>
+                    <p id="overlay-msg">Score: <span id="final-score">0</span></p>
+                    <button id="restart-btn" class="primary-btn">PLAY AGAIN</button>
+                    <p class="controls-hint">Use arrow keys or WASD to move</p>
+                </div>
+            </div>
+
+            <div id="start-screen" class="overlay">
+                <div class="overlay-content">
+                    <h2>READY?</h2>
+                    <p>Guide the snake to the neon pulses</p>
+                    <button id="start-btn" class="primary-btn">START GAME</button>
+                    <p class="controls-hint">Arrow Keys / WASD to Play</p>
+                </div>
+            </div>
+        </div>
+
+        <footer class="game-footer">
+            <div class="key-hints">
+                <span class="key">↑</span>
+                <span class="key">←</span>
+                <span class="key">↓</span>
+                <span class="key">→</span>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
